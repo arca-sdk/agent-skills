@@ -6,7 +6,7 @@ Shared skills for Codex and Claude Code across local projects.
 | --- | --- |
 | [Full Send](full-send/SKILL.md) | Takes a change through verification, PR review and merge. |
 | [Full Stop](full-stop/SKILL.md) | Prepares the PR for you to merge. Questioning the diff puts the PR back in draft. |
-| [Babysit PR](babysit-pr/SKILL.md) | Monitors checks and reviews. When CodeRabbit is present, it requires a review of the latest commit and retries after rate limits. |
+| [Babysit PR](babysit-pr/SKILL.md) | Monitors checks and reviews. |
 | [Leaving PR Comments](leaving-pr-comments/SKILL.md) | Formats comments posted on your behalf. |
 | [shadcn/ui](shadcnui/SKILL.md) | Uses the project's existing UI components. |
 
